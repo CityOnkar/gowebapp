@@ -1,0 +1,14 @@
+apiVersion: app/v1
+kind: Service
+metadata: 
+  name: go-web-app-service
+  labels:
+    app: go-web-app
+spec:
+  type: ClusterIP
+  selector: 
+    app: go-web-app
+  ports:
+  - port: 80
+    targetport: 8080
+    protocol: TCP
