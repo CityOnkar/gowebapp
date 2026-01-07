@@ -11,9 +11,9 @@ spec:
     http:
       paths:
       - path: /
-        pathtype: Prefix
+        pathType: Prefix
         backend:
           service:
-            name: go-web-app
+            name: go-web-app-service
             port:
               number: 80
